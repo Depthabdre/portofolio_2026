@@ -20,6 +20,16 @@ export const appsList = [
     localIconUrl: "/icons/focus-mac.png",
   },
   {
+    id: "consistency",
+    name: "Consistency Tracker",
+    platformKey: "macos",
+    description: "Set daily goals, log focused time, and see your streaks in a calendar. Your progress stays on your device.",
+    ctaText: "Download DMG",
+    ctaUrl: "/apps/Consistency-1.0.1.dmg",
+    status: "active",
+    localIconUrl: "/icons/consistency.png",
+  },
+  {
     id: "student-focus",
     name: "Student Focus App",
     platformKey: "web",
